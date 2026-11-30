@@ -1,0 +1,11 @@
+{
+  "name": "justekal-profile-blueprint",
+  "private": true,
+  "type": "module",
+  "scripts": { "generate": "node generate.mjs" },
+  "dependencies": {
+    "@fontsource/courier-prime": "^5.1.0",
+    "@fontsource/dm-sans": "^5.1.0",
+    "@fontsource/unbounded": "^5.1.0"
+  }
+}
