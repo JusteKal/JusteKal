@@ -362,6 +362,117 @@ ${cartouche(W - 24, H - 24, ['JK-GH', 'ÉCH. 1:1', 'JUSTEKAL'], { size: 13, ch: 
   return svgDoc(W, H, ['u700', 'd400', 'm400', 'm700'], body, css);
 }
 
+/* ───────────── planches fixes : fiche, outillage, réalisations ───────────── */
+const JK_PATH = 'M232 155 L232 305 C232 333.719 208.719 357 180 357 C151.281 357 128 333.719 128 305 L128 289 M300 155 L300 357 M300 267 L384 357 M300 267 L384 155';
+
+const FICHE = [
+  ['NOM', 'Nathanaël « JusteKal » Canas Perez'],
+  ['LIEU', 'Belgique'],
+  ['POSTE', 'Mapper FiveM — MindCity RP (depuis 03/2025)'],
+  ['BOUTIQUE', 'forgemods.de/creators/justekal'],
+  ['CHAÎNE', 'Blender  →  Sollumz  →  CodeWalker  →  en jeu'],
+  ['À CÔTÉ', 'Dev front autodidacte — Vue, Nuxt, TypeScript'],
+  ['EN COURS', 'Des maps, mon portfolio et des petits outils'],
+];
+
+const OUTILLAGE = [
+  ['MAPPING', ['BLENDER', 'SOLLUMZ', 'CODEWALKER', 'FIVEM'], true],
+  ['FRONT', ['VUE', 'NUXT', 'TYPESCRIPT', 'JAVASCRIPT', 'HTML', 'CSS', 'TAILWIND']],
+  ['AUTRES', ['PYTHON', 'JAVA', 'C#', '.NET', 'LUA']],
+  ['OUTILS', ['GIT', 'GITHUB', 'VERCEL', 'NETLIFY', 'DOCKER', 'VS CODE']],
+];
+
+const REALISATIONS = [
+  { nom: 'Portfolio mapping', url: 'https://justekal-map.vercel.app', tags: ['NUXT 4', 'GSAP', 'LEAFLET'], tampon: 'EN LIGNE',
+    desc: "Vitrine « plan d'architecte » de mes maps FiveM : carte Leaflet interactive, animations GSAP, FR/EN." },
+  { nom: 'TaxiPannel', url: 'https://github.com/JusteKal/TaxiPannel', tags: ['TYPESCRIPT', 'CANVAS'], tampon: 'DÉMO',
+    desc: "Génère l'atlas animé des pubs de toit du LS Taxi de MindCity : fondu enchaîné, export d'un GIF 2×2 prêt pour le jeu." },
+  { nom: 'FxNatives', url: 'https://github.com/JusteKal/FxNatives', tags: ['PYTHON', 'FLOW LAUNCHER'],
+    desc: 'Plugin Flow Launcher pour chercher toutes les natives FiveM / GTA V (nom, hash, signature, doc) sans lâcher le clavier.' },
+  { nom: 'Pear HUD', url: 'https://github.com/JusteKal/mc_pearhud', tags: ['JAVA', 'MINECRAFT'],
+    desc: 'Mod Minecraft qui affiche la musique en cours dans Pear Desktop : pochette, barre de progression, se range tout seul.' },
+  { nom: 'Pear Desktop × Flow', url: 'https://github.com/JusteKal/Flow.Launcher.Plugin.PearDesktop', tags: ['PYTHON', 'FLOW LAUNCHER'],
+    desc: 'Piloter Pear Desktop (YouTube Music) depuis Flow Launcher : lecture, suivant, recherche, zéro dépendance.' },
+  { nom: 'IslandBar', url: null, tags: ['C#', 'WPF', '.NET 8'], tampon: 'EN CHANTIER',
+    desc: 'Une pilule flottante façon Dynamic Island pour Windows : médias, agenda, fichiers, Bluetooth, lancement rapide.' },
+];
+
+function cadreFixe(w, h, annot, titre, code) {
+  return `<rect x="6" y="6" width="${w - 12}" height="${h - 12}" fill="none" stroke="${C.trait}" stroke-width="1.5"/>
+<text class="m" x="24" y="34" font-size="11" letter-spacing="2.5" opacity=".85">${esc(annot)}</text>
+${titre ? `<text class="u" x="24" y="64" font-size="20" letter-spacing="-.5">${esc(titre)}</text>` : ''}
+${cartouche(w, h, [code, 'JUSTEKAL'])}`;
+}
+
+function tampon(x, y, label, rot = -4) {
+  const sw = monoW(label, 10, 1.6) + 16;
+  return `<g transform="rotate(${rot} ${x + sw / 2} ${y + 10})">
+<rect x="${x - 3}" y="${y - 3}" width="${sw + 6}" height="26" fill="none" stroke="${C.trait}" stroke-width="1"/>
+<rect x="${x}" y="${y}" width="${sw}" height="20" fill="${C.plan}" stroke="${C.trait}" stroke-width="2"/>
+<text class="m" x="${x + sw / 2}" y="${y + 14}" font-size="10" font-weight="700" letter-spacing="1.6" text-anchor="middle">${esc(label)}</text></g>`;
+}
+
+function planFiche() {
+  const W = 900, H = 340, x0 = 24, x1 = 590, lc = 120, y0 = 84, rh = 32;
+  let b = cadreFixe(W, H, '// VUE A — IDENTITÉ', 'Fiche technique', 'JK-01A');
+  b += `<g fill="none" stroke="${C.trait}" stroke-width="1.2"><rect x="${x0}" y="${y0}" width="${x1 - x0}" height="${rh * FICHE.length}"/><path d="M${x0 + lc} ${y0}V${y0 + rh * FICHE.length}"/>`;
+  for (let i = 1; i < FICHE.length; i++) b += `<path d="M${x0} ${y0 + rh * i}H${x1}" opacity=".5"/>`;
+  b += '</g>';
+  FICHE.forEach(([l, v], i) => {
+    const y = y0 + rh * i + 20.5;
+    b += `<text class="m" x="${x0 + 12}" y="${y}" font-size="10" letter-spacing="1.6" opacity=".85">${esc(l)}</text>
+<text class="d" x="${x0 + lc + 14}" y="${y}" font-size="14" font-weight="${i === 0 ? 500 : 400}">${esc(v)}</text>`;
+  });
+  // logo JK coté, à droite
+  b += `<g transform="translate(618 46) scale(.55)">
+<g fill="none" stroke="${C.trait}" stroke-opacity=".75" stroke-width="1.8">
+<path d="M40 143 L472 143 M472 369 L40 369 M114 100 L114 420 M398 420 L398 100"/>
+<path d="M256 92 L256 420 M40 256 L472 256" stroke-dasharray="14 4 2 4"/>
+<circle cx="180" cy="305" r="52" stroke-dasharray="4 4"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="${C.trait}" stroke-width="28" d="${JK_PATH}"/><path stroke="${C.plan}" stroke-width="24" d="${JK_PATH}"/></g></g>
+${cote(681, 838, 288, '284')}`;
+  return svgDoc(W, H, ['u700', 'd400', 'd500', 'm400', 'm700'], b);
+}
+
+function planOutillage() {
+  const W = 900, x0 = 24, x1 = 876, lc = 120, y0 = 84, rh = 50, H = y0 + rh * OUTILLAGE.length + 50;
+  let b = cadreFixe(W, H, '// VUE A — NOMENCLATURE', 'Outillage', 'JK-02A');
+  b += `<g fill="none" stroke="${C.trait}" stroke-width="1.2"><rect x="${x0}" y="${y0}" width="${x1 - x0}" height="${rh * OUTILLAGE.length}"/><path d="M${x0 + lc} ${y0}V${y0 + rh * OUTILLAGE.length}"/>`;
+  for (let i = 1; i < OUTILLAGE.length; i++) b += `<path d="M${x0} ${y0 + rh * i}H${x1}" opacity=".5"/>`;
+  b += '</g>';
+  OUTILLAGE.forEach(([l, outils, plein], i) => {
+    const y = y0 + rh * i;
+    b += `<text class="m" x="${x0 + 12}" y="${y + 29}" font-size="10.5" letter-spacing="1.8">${esc(l)}</text>`;
+    let x = x0 + lc + 14;
+    outils.forEach((o) => {
+      const w = monoW(o, 11, 1.5) + 22;
+      b += plein
+        ? `<rect x="${x}" y="${y + 12}" width="${w}" height="26" fill="${C.trait}"/><text class="m" x="${x + w / 2}" y="${y + 29}" font-size="11" font-weight="700" letter-spacing="1.5" text-anchor="middle" style="fill:${C.plan}">${esc(o)}</text>`
+        : `<rect x="${x}" y="${y + 12}" width="${w}" height="26" fill="none" stroke="${C.trait}" stroke-width="1.2"/><text class="m" x="${x + w / 2}" y="${y + 29}" font-size="11" letter-spacing="1.5" text-anchor="middle">${esc(o)}</text>`;
+      x += w + 8;
+    });
+  });
+  b += `<text class="m" x="${x0}" y="${H - 22}" font-size="9.5" letter-spacing="1.5" opacity=".75">■ OUTIL PRINCIPAL   □ OUTIL D'APPOINT</text>`;
+  return svgDoc(W, H, ['u700', 'm400', 'm700'], b);
+}
+
+function planRealisation(r, i) {
+  const W = 420, H = 180, code = `JK-03${'ABCDEF'[i]}`;
+  let b = `<rect x="6" y="6" width="${W - 12}" height="${H - 12}" fill="none" stroke="${C.trait}" stroke-width="1.5"/>
+<text class="m" x="22" y="30" font-size="10" letter-spacing="2.2" opacity=".85">// RÉALISATION 0${i + 1}</text>
+<text class="u" x="22" y="56" font-size="17" letter-spacing="-.3">${esc(cut(r.nom, 24))}</text>`;
+  if (r.tampon) b += tampon(W - 22 - (monoW(r.tampon, 10, 1.6) + 16), 18, r.tampon);
+  wrap(r.desc, 56, 3).forEach((l, k) => { b += `<text class="d" x="22" y="${80 + k * 17}" font-size="12.5" opacity=".95">${esc(l)}</text>`; });
+  let x = 22;
+  r.tags.forEach((t) => {
+    const w = monoW(t, 9.5, 1.2) + 14;
+    b += `<rect x="${x}" y="${H - 44}" width="${w}" height="18" fill="none" stroke="${C.trait}" stroke-width="1.1"/><text class="m" x="${x + w / 2}" y="${H - 31.5}" font-size="9.5" letter-spacing="1.2" text-anchor="middle">${esc(t)}</text>`;
+    x += w + 6;
+  });
+  return svgDoc(W, H, ['u700', 'd400', 'm400', 'm700'], b + cartouche(W, H, [code]));
+}
+
 /* ───────────── README : section « derniers chantiers » ───────────── */
 function majReadme(chantiers) {
   const file = path.join(ROOT, 'README.md');
@@ -385,6 +496,9 @@ fs.mkdirSync(OUT, { recursive: true });
 write('banniere.svg', banniere());
 [['01', 'FICHE TECHNIQUE'], ['02', 'OUTILLAGE'], ['03', 'RÉALISATIONS'], ['04', "RELEVÉ D'ACTIVITÉ"], ['05', 'DERNIERS CHANTIERS']]
   .forEach(([n, t]) => write(`sep-${n}.svg`, separateur(n, t)));
+write('fiche.svg', planFiche());
+write('outillage.svg', planOutillage());
+REALISATIONS.forEach((r, i) => write(`realisation-${i + 1}.svg`, planRealisation(r, i)));
 
 if (!TOKEN) {
   console.warn('Pas de GH_TOKEN : seules la bannière et les séparateurs ont été générés.');

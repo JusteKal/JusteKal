@@ -13,16 +13,7 @@
 
 <img src="./assets/generated/sep-01.svg" width="100%" alt="Planche 01 — Fiche technique">
 
-```yaml
-nom:        Nathanaël "JusteKal" Canas Perez
-lieu:       Belgique 🇧🇪
-poste:      mapper FiveM — MindCity RP (depuis 03/2025)
-boutique:   forgemods.de/creators/justekal
-chaîne:     Blender → Sollumz → CodeWalker → en jeu
-à_côté:     dev front autodidacte — Vue, Nuxt, TypeScript
-en_cours:   des maps, mon portfolio « plan d'architecte »,
-            et des petits outils que j'utilise tous les jours
-```
+<img src="./assets/generated/fiche.svg" width="100%" alt="Fiche technique : Nathanaël « JusteKal » Canas Perez, Belgique, mapper FiveM chez MindCity RP depuis 03/2025, boutique forgemods.de/creators/justekal, chaîne Blender → Sollumz → CodeWalker, dev front autodidacte (Vue, Nuxt, TypeScript)">
 
 <details>
 <summary><b>Ce que je fais en tant que mapper</b></summary>
@@ -37,76 +28,22 @@ en_cours:   des maps, mon portfolio « plan d'architecte »,
 
 <img src="./assets/generated/sep-02.svg" width="100%" alt="Planche 02 — Outillage">
 
-<table>
-  <tr>
-    <td align="center" width="140"><code>MAPPING</code></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=blender&theme=dark" height="40" alt="Blender">
-      <img src="https://img.shields.io/badge/Sollumz-164a9c?style=for-the-badge" height="40" alt="Sollumz">
-      <img src="https://img.shields.io/badge/CodeWalker-164a9c?style=for-the-badge" height="40" alt="CodeWalker">
-      <img src="https://img.shields.io/badge/FiveM-164a9c?style=for-the-badge&logo=fivem&logoColor=eaf2ff" height="40" alt="FiveM">
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><code>FRONT</code></td>
-    <td><img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,js,html,css,tailwind&theme=dark" height="40" alt="Vue, Nuxt, TypeScript, JavaScript, HTML, CSS, Tailwind"></td>
-  </tr>
-  <tr>
-    <td align="center"><code>AUTRES</code></td>
-    <td><img src="https://skillicons.dev/icons?i=py,java,cs,dotnet,lua&theme=dark" height="40" alt="Python, Java, C#, .NET, Lua"></td>
-  </tr>
-  <tr>
-    <td align="center"><code>OUTILS</code></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,docker,vscode&theme=dark" height="40" alt="Git, GitHub, Vercel, Netlify, Docker, VS Code"></td>
-  </tr>
-</table>
+<img src="./assets/generated/outillage.svg" width="100%" alt="Outillage — Mapping : Blender, Sollumz, CodeWalker, FiveM · Front : Vue, Nuxt, TypeScript, JavaScript, HTML, CSS, Tailwind · Autres : Python, Java, C#, .NET, Lua · Outils : Git, GitHub, Vercel, Netlify, Docker, VS Code">
 
 <img src="./assets/generated/sep-03.svg" width="100%" alt="Planche 03 — Réalisations">
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://justekal-map.vercel.app">Portfolio mapping</a></h4>
-      Vitrine « plan d'architecte » de mes maps FiveM : carte Leaflet interactive, animations GSAP, FR/EN.<br><br>
-      <img src="https://img.shields.io/badge/Nuxt_4-164a9c?style=flat-square&logo=nuxt&logoColor=eaf2ff">
-      <img src="https://img.shields.io/badge/GSAP-164a9c?style=flat-square&logo=greensock&logoColor=eaf2ff">
-      <img src="https://img.shields.io/badge/Leaflet-164a9c?style=flat-square&logo=leaflet&logoColor=eaf2ff">
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/JusteKal/TaxiPannel">TaxiPannel</a></h4>
-      Génère l'atlas animé des pubs de toit du LS Taxi de MindCity : on dépose les images, fondu enchaîné, export d'un GIF 2×2 prêt pour le jeu.<br><br>
-      <img src="https://img.shields.io/badge/TypeScript-164a9c?style=flat-square&logo=typescript&logoColor=eaf2ff">
-      <img src="https://img.shields.io/badge/Canvas-164a9c?style=flat-square&logo=html5&logoColor=eaf2ff">
-      <a href="https://justekal.github.io/TaxiPannel/"><img src="https://img.shields.io/badge/démo-en_ligne-eaf2ff?style=flat-square&labelColor=164a9c"></a>
-    </td>
+    <td width="50%"><a href="https://justekal-map.vercel.app"><img src="./assets/generated/realisation-1.svg" width="100%" alt="Portfolio mapping"></a></td>
+    <td width="50%"><a href="https://github.com/JusteKal/TaxiPannel"><img src="./assets/generated/realisation-2.svg" width="100%" alt="TaxiPannel"></a></td>
   </tr>
   <tr>
-    <td valign="top">
-      <h4><a href="https://github.com/JusteKal/FxNatives">FxNatives</a></h4>
-      Plugin Flow Launcher pour chercher toutes les natives FiveM / GTA V (nom, hash, signature, doc) sans lâcher le clavier.<br><br>
-      <img src="https://img.shields.io/badge/Python-164a9c?style=flat-square&logo=python&logoColor=eaf2ff">
-      <img src="https://img.shields.io/badge/Flow_Launcher-164a9c?style=flat-square">
-    </td>
-    <td valign="top">
-      <h4><a href="https://github.com/JusteKal/mc_pearhud">Pear HUD</a></h4>
-      Mod Minecraft qui affiche la musique en cours dans Pear Desktop : pochette, barre de progression, apparaît puis se range tout seul.<br><br>
-      <img src="https://img.shields.io/badge/Java-164a9c?style=flat-square&logo=openjdk&logoColor=eaf2ff">
-      <img src="https://img.shields.io/badge/Minecraft-164a9c?style=flat-square&logo=modrinth&logoColor=eaf2ff">
-    </td>
+    <td width="50%"><a href="https://github.com/JusteKal/FxNatives"><img src="./assets/generated/realisation-3.svg" width="100%" alt="FxNatives"></a></td>
+    <td width="50%"><a href="https://github.com/JusteKal/mc_pearhud"><img src="./assets/generated/realisation-4.svg" width="100%" alt="Pear HUD"></a></td>
   </tr>
   <tr>
-    <td valign="top">
-      <h4><a href="https://github.com/JusteKal/Flow.Launcher.Plugin.PearDesktop">Pear Desktop pour Flow Launcher</a></h4>
-      Piloter Pear Desktop (YouTube Music) depuis Flow Launcher : lecture, suivant, recherche, zéro dépendance.<br><br>
-      <img src="https://img.shields.io/badge/Python-164a9c?style=flat-square&logo=python&logoColor=eaf2ff">
-      <img src="https://img.shields.io/badge/Flow_Launcher-164a9c?style=flat-square">
-    </td>
-    <td valign="top">
-      <h4>IslandBar <sub><code>EN CHANTIER</code></sub></h4>
-      Une pilule flottante façon Dynamic Island pour Windows : médias, agenda, dépôt de fichiers, Bluetooth, lancement rapide.<br><br>
-      <img src="https://img.shields.io/badge/C%23-164a9c?style=flat-square&logo=dotnet&logoColor=eaf2ff">
-      <img src="https://img.shields.io/badge/WPF-.NET_8-164a9c?style=flat-square">
-    </td>
+    <td width="50%"><a href="https://github.com/JusteKal/Flow.Launcher.Plugin.PearDesktop"><img src="./assets/generated/realisation-5.svg" width="100%" alt="Pear Desktop pour Flow Launcher"></a></td>
+    <td width="50%"><img src="./assets/generated/realisation-6.svg" width="100%" alt="IslandBar (en chantier)"></td>
   </tr>
 </table>
 
