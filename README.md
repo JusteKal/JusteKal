@@ -89,4 +89,4 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=JusteKal&style=flat-square&color=164a9c&label=VISITES" alt="Visites du profil">
 </p>
-<p align="center"><sub><code>// dessiné par JusteKal · éch. 1:1 · <!-- REV:START -->rév. 2026.11.30<!-- REV:END --> · planches régénérées chaque jour</code></sub></p>
+<p align="center"><sub><code>// dessiné par JusteKal · éch. 1:1 · <!-- REV:START -->rév. 2026.12.01<!-- REV:END --> · planches régénérées chaque jour</code></sub></p>

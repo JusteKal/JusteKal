@@ -23,12 +23,12 @@ text{fill:#eaf2ff}
 <circle class="arc" cx="112" cy="160" r="55" stroke-width="5" stroke-dasharray="345.6 345.6" transform="rotate(-90 112 160)"/>
 </g>
 <rect x="78" y="136" width="68" height="44" fill="#164a9c"/>
-<text class="u" x="112" y="166" font-size="28" text-anchor="middle">13</text>
+<text class="u" x="112" y="166" font-size="28" text-anchor="middle">14</text>
 <text class="m" x="112" y="179" font-size="9" letter-spacing="2" text-anchor="middle">JOURS</text><g fill="none" stroke="#eaf2ff" stroke-width="1.2"><rect x="214" y="84" width="257" height="126"/><path d="M214 126H471M214 168H471"/></g><text class="m" x="225" y="100" font-size="9.5" letter-spacing="1.2" opacity=".8">SÉRIE ACTUELLE</text>
-<text class="u" x="225" y="119" font-size="15">13 jours</text>
-<text class="m" x="460" y="119" font-size="10" letter-spacing="1" text-anchor="end">18.11.26 → 30.11.26</text><text class="m" x="225" y="142" font-size="9.5" letter-spacing="1.2" opacity=".8">RECORD</text>
-<text class="u" x="225" y="161" font-size="15">13 jours</text>
-<text class="m" x="460" y="161" font-size="10" letter-spacing="1" text-anchor="end">18.11.26 → 30.11.26</text><text class="m" x="225" y="184" font-size="9.5" letter-spacing="1.2" opacity=".8">TOTAL</text>
-<text class="u" x="225" y="203" font-size="15">501</text>
+<text class="u" x="225" y="119" font-size="15">14 jours</text>
+<text class="m" x="460" y="119" font-size="10" letter-spacing="1" text-anchor="end">18.11.26 → 01.12.26</text><text class="m" x="225" y="142" font-size="9.5" letter-spacing="1.2" opacity=".8">RECORD</text>
+<text class="u" x="225" y="161" font-size="15">14 jours</text>
+<text class="m" x="460" y="161" font-size="10" letter-spacing="1" text-anchor="end">18.11.26 → 01.12.26</text><text class="m" x="225" y="184" font-size="9.5" letter-spacing="1.2" opacity=".8">TOTAL</text>
+<text class="u" x="225" y="203" font-size="15">504</text>
 <text class="m" x="460" y="203" font-size="10" letter-spacing="1" text-anchor="end">DEPUIS 2020</text><g><rect x="313.8" y="240" width="175.2" height="24" fill="#164a9c"/><path d="M313.8 264V240H489" fill="none" stroke="#eaf2ff" stroke-width="2"/><text class="m" x="348.8" y="255.5" font-size="10" letter-spacing="2" text-anchor="middle">JK-04B</text><path d="M383.8 240V264" stroke="#eaf2ff" stroke-width="1.5"/><text class="m" x="436.40000000000003" y="255.5" font-size="10" letter-spacing="4.4" text-anchor="middle" font-weight="700">JUSTEKAL</text></g>
 </svg>
