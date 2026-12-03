@@ -30,23 +30,6 @@
 
 <img src="./assets/generated/outillage.svg" width="100%" alt="Outillage — Mapping : Blender, Sollumz, CodeWalker, FiveM · Front : Vue, Nuxt, TypeScript, JavaScript, HTML, CSS, Tailwind · Autres : Python, Java, C#, .NET, Lua · Outils : Git, GitHub, Vercel, Netlify, Docker, VS Code">
 
-<img src="./assets/generated/sep-03.svg" width="100%" alt="Planche 03 — Réalisations">
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://justekal-map.vercel.app"><img src="./assets/generated/realisation-1.svg" width="100%" alt="Portfolio mapping"></a></td>
-    <td width="50%"><a href="https://github.com/JusteKal/TaxiPannel"><img src="./assets/generated/realisation-2.svg" width="100%" alt="TaxiPannel"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/JusteKal/FxNatives"><img src="./assets/generated/realisation-3.svg" width="100%" alt="FxNatives"></a></td>
-    <td width="50%"><a href="https://github.com/JusteKal/mc_pearhud"><img src="./assets/generated/realisation-4.svg" width="100%" alt="Pear HUD"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/JusteKal/Flow.Launcher.Plugin.PearDesktop"><img src="./assets/generated/realisation-5.svg" width="100%" alt="Pear Desktop pour Flow Launcher"></a></td>
-    <td width="50%"><img src="./assets/generated/realisation-6.svg" width="100%" alt="IslandBar (en chantier)"></td>
-  </tr>
-</table>
-
 <p align="center"><sub>
   Aussi : <a href="https://weekend.justekal.be">est-ce que c'est bientôt le weekend ?</a> ·
   <a href="https://github.com/JusteKal/sheets-dark-edge">sheets-dark-edge</a> ·
@@ -66,23 +49,6 @@
 <p align="center">
   <img src="./assets/generated/contributions.svg" width="98.5%" alt="Calendrier des contributions sur un an">
 </p>
-
-<img src="./assets/generated/sep-05.svg" width="100%" alt="Planche 05 — Derniers chantiers">
-
-<!-- CHANTIERS:START -->
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/JusteKal/lucifer-ink-studio"><img src="./assets/generated/chantier-1.svg" width="100%" alt="lucifer-ink-studio — Créateur de publications et stories Instagram pour le studio Lucifer Ink"></a></td>
-    <td width="50%"><a href="https://github.com/JusteKal/gyra-studio"><img src="./assets/generated/chantier-2.svg" width="100%" alt="gyra-studio — Site vitrine d&apos;Emote Studio (éditeur d&apos;emotes GTA V / FiveM)"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/JusteKal/Maude"><img src="./assets/generated/chantier-3.svg" width="100%" alt="Maude"></a></td>
-    <td width="50%"><a href="https://github.com/JusteKal/Flow.Launcher.Plugin.PearDesktop"><img src="./assets/generated/chantier-4.svg" width="100%" alt="Flow.Launcher.Plugin.PearDesktop"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/JusteKal/mc_pearhud"><img src="./assets/generated/chantier-5.svg" width="100%" alt="mc_pearhud — Affiche la musique en cours de Pear Desktop dans le HUD de Minecraft"></a></td>
-    <td width="50%"><a href="https://github.com/JusteKal/jstk"><img src="./assets/generated/chantier-6.svg" width="100%" alt="jstk"></a></td>
-  </tr>
 </table>
 <!-- CHANTIERS:END -->
 
