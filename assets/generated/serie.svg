@@ -20,13 +20,13 @@ text{fill:#eaf2ff}
 <circle cx="112" cy="160" r="64" stroke-width="1.5"/>
 <circle cx="112" cy="160" r="46" stroke-dasharray="3 4" opacity=".6"/>
 <path d="M26 160H198M112 74V246" stroke-dasharray="12 4 2 4" opacity=".45"/>
-<circle class="arc" cx="112" cy="160" r="55" stroke-width="5" stroke-dasharray="49.4 345.6" transform="rotate(-90 112 160)"/>
+<circle class="arc" cx="112" cy="160" r="55" stroke-width="5" stroke-dasharray="0.0 345.6" transform="rotate(-90 112 160)"/>
 </g>
 <rect x="78" y="136" width="68" height="44" fill="#164a9c"/>
-<text class="u" x="112" y="166" font-size="28" text-anchor="middle">2</text>
+<text class="u" x="112" y="166" font-size="28" text-anchor="middle">0</text>
 <text class="m" x="112" y="179" font-size="9" letter-spacing="2" text-anchor="middle">JOURS</text><g fill="none" stroke="#eaf2ff" stroke-width="1.2"><rect x="214" y="84" width="257" height="126"/><path d="M214 126H471M214 168H471"/></g><text class="m" x="225" y="100" font-size="9.5" letter-spacing="1.2" opacity=".8">SÉRIE ACTUELLE</text>
-<text class="u" x="225" y="119" font-size="15">2 jours</text>
-<text class="m" x="460" y="119" font-size="10" letter-spacing="1" text-anchor="end">07.12.26 → 08.12.26</text><text class="m" x="225" y="142" font-size="9.5" letter-spacing="1.2" opacity=".8">RECORD</text>
+<text class="u" x="225" y="119" font-size="15">0 jour</text>
+<text class="m" x="460" y="119" font-size="10" letter-spacing="1" text-anchor="end">— EN PAUSE —</text><text class="m" x="225" y="142" font-size="9.5" letter-spacing="1.2" opacity=".8">RECORD</text>
 <text class="u" x="225" y="161" font-size="15">14 jours</text>
 <text class="m" x="460" y="161" font-size="10" letter-spacing="1" text-anchor="end">18.11.26 → 01.12.26</text><text class="m" x="225" y="184" font-size="9.5" letter-spacing="1.2" opacity=".8">TOTAL</text>
 <text class="u" x="225" y="203" font-size="15">525</text>
